@@ -5,10 +5,10 @@ if(location.pathname===old||location.pathname.startsWith(old+'/')){
   link.href='/Khutwa'+(location.pathname.slice(old.length)||'/')+location.search+location.hash;
   location.replace(link.href);
 }
-const social='/Social_Media_Project';
+for(const social of ['/Social_Media_Project','/Aurora']){
 if(location.pathname===social||location.pathname.startsWith(social+'/')){
-  link.textContent='Open Aurora';
-  link.href='/Aurora'+(location.pathname.slice(social.length)||'/')+location.search+location.hash;
+  link.textContent='Open Lamma';
+  link.href='/Lamma'+(location.pathname.slice(social.length)||'/')+location.search+location.hash;
   location.replace(link.href);
 }
-</script></html>
+}</script></html>
