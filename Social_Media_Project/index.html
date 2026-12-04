@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aurora has moved</title><main><h1>Aurora has moved</h1><a id="destination" href="/Aurora/">Open Aurora · افتح أورورا</a></main><script>
+const link=document.getElementById('destination');
+const old='/Social_Media_Project';
+if(location.pathname===old||location.pathname.startsWith(old+'/')){
+  link.href='/Aurora'+(location.pathname.slice(old.length)||'/')+location.search+location.hash;
+  location.replace(link.href);
+}
+</script></html>
