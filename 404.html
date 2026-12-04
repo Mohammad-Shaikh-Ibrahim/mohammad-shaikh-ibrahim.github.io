@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Khutwa has moved</title><main><h1>Khutwa has moved</h1><a id="destination" href="/Khutwa/">Open Khutwa · افتح خطوة</a></main><script>
+const link=document.getElementById('destination');
+const old='/KhutwaBoard';
+if(location.pathname===old||location.pathname.startsWith(old+'/')){
+  link.href='/Khutwa/'+location.search+location.hash;
+  location.replace(link.href);
+}
+</script></html>
