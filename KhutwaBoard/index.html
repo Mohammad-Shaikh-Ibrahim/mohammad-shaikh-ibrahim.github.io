@@ -2,7 +2,7 @@
 const link=document.getElementById('destination');
 const old='/KhutwaBoard';
 if(location.pathname===old||location.pathname.startsWith(old+'/')){
-  link.href='/Khutwa/'+location.search+location.hash;
+  link.href='/Khutwa'+(location.pathname.slice(old.length)||'/')+location.search+location.hash;
   location.replace(link.href);
 }
 </script></html>
